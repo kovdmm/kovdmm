@@ -42,3 +42,5 @@
   <img alt="Code::Stats Activity" src="https://codestats-badge.vercel.app/api/code-stats/activity?user=kovdmm&borderless=true" width="846" />
   <img alt="Code::Stats" src="https://codestats-badge.vercel.app/api/code-stats?user=kovdmm&showLangXP=true&limit=12&borderless=true" width="846" />
 </a>
+
+[![Codewars](https://codewars-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&borderless=true&limit=6)](https://codewars-badge-reloaded.vercel.app)
