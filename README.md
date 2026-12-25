@@ -36,6 +36,13 @@
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+<a href="https://github.com/kovdmm?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kovdmm&layout=compact&theme=github_dark">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kovdmm&layout=compact" alt="Most used languages">
+  </picture>
+</a>
+
 ### Code::Stats Activity & Language Experience
 
 [![Code::Stats](https://codestats-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&limit=14)](https://codestats-badge-reloaded.vercel.app)
