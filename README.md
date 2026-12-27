@@ -36,15 +36,9 @@
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-<a href="https://github.com/kovdmm?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kovdmm&layout=compact&theme=github_dark">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kovdmm&layout=compact" alt="Most used languages">
-  </picture>
-</a>
-
 ### Code::Stats Activity & Language Experience
 
-[![Code::Stats](https://codestats-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&limit=14)](https://codestats-badge-reloaded.vercel.app)
-[![Code::Stats Activity](https://codestats-badge-reloaded.vercel.app/api/activity?user=kovdmm&width=846&theme=auto)](https://codestats.net/users/kovdmm)
+[![Code::Stats](https://codestats-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&layout=compact-bar&limit=8)](https://codestats-badge-reloaded.vercel.app)
+[![Code::Stats](https://codestats-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&layout=grid&limit=8)](https://codestats-badge-reloaded.vercel.app)
+[![Code::Stats Activity](https://codestats-badge-reloaded.vercel.app/api/activity?user=kovdmm&width=846&theme=auto)](https://codestats-badge-reloaded.vercel.app)
 [![Codewars](https://codewars-badge-reloaded.vercel.app/api/card?user=kovdmm&width=846&theme=auto&limit=6)](https://codewars-badge-reloaded.vercel.app)
